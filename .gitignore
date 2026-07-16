@@ -1,0 +1,11 @@
+accent_env/
+__pycache__/
+*.pyc
+.env
+
+final_output.mp3
+converted_output.mp3
+text.txt
+
+*.wav
+*.mp3
